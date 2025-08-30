@@ -1,0 +1,24 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+viaIR = true
+optimizer = true
+optimizer_runs = 200
+evm_version = "paris"
+
+gas_reports = ["FileRegistry"]
+remappings = [
+    "forge-std/=lib/forge-std/src/",
+    "@openzeppelin/contracts/=lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/",
+    "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/"
+]
+
+[rpc_endpoints]
+sepolia   = "${SEPOLIA_RPC_URL}"
+localhost = "http://127.0.0.1:8545"
+
+
+[etherscan]
+# for forge --verify
+# sepolia = { key = "M942R7RMUA2C4Y65C1HU1VIBZ4ECXZN5JJ" }
